@@ -1,5 +1,7 @@
 # 构建产物
-build/
+build*/
+install/
+ros2_ws/log/
 kernel_meta/
 .cache/
 __pycache__/
@@ -25,4 +27,6 @@ docs/*.zip
 # 本地可视化页与工具缓存
 spatial_memory/docs/dataflow.html
 .trae-html-share-packages/
-m
+
+# 本地实验脚本与产物（不上版本库）
+tests/

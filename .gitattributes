@@ -1,0 +1,2 @@
+# 统一用 LF：Windows 侧检出成 CRLF 会让 rosidl 解析 .srv 的 --- 分隔行出错
+* text=auto eol=lf
