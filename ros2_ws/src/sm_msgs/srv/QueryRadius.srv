@@ -1,0 +1,4 @@
+float32[3] center
+float32 radius
+---
+sm_msgs/QueryResult[] results
